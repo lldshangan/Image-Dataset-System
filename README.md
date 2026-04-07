@@ -415,5 +415,3 @@ uv run pytest --cov=app tests/
 ## License
 
 MIT License
-
-## 数据集管理功能
